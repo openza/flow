@@ -353,9 +353,9 @@
                         </StackPanel>
                         <HyperlinkButton
                             Grid.Column="1"
-                            AutomationProperties.Name="Email the Openza Flow maintainer"
-                            Content="deependra@solanky.dev"
-                            NavigateUri="mailto:deependra@solanky.dev" />
+                            AutomationProperties.Name="Email the Openza team"
+                            Content="hello@openza.org"
+                            NavigateUri="mailto:hello@openza.org" />
                     </Grid>
                 </Border>
             </StackPanel>
